@@ -1,4 +1,4 @@
-# 🎨 Mini-Graffiti
+# Mini-Graffiti
 
 Projet réalisé en L2 Informatique et Gestion.
 
@@ -7,7 +7,7 @@ Le programme génère des conjectures entre invariants de graphes, les teste sur
 
 ---
 
-## 🎯 Objectifs du projet
+## Objectifs du projet
 
 L’objectif principal du projet est de comprendre une démarche expérimentale :
 * formuler des hypothèses,
@@ -16,7 +16,7 @@ L’objectif principal du projet est de comprendre une démarche expérimentale 
 * et mettre en évidence les limites des conjectures générées par une intelligence artificielle.
 
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - Construction automatique d’un **zoo de graphes** (chemins, cycles, arbres, graphes complets, bipartis, graphes aléatoires)
 - Calcul de plusieurs **invariants de graphes**
@@ -42,7 +42,7 @@ Bibliothèques Python utilisées :
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1️⃣ Cloner le dépôt GitHub
 bash git clone https://github.com/Omaima05/mini-graffiti.git cd Mini-Graffiti
